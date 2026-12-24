@@ -69,3 +69,20 @@ Successfully simulated and tested using Wokwi.
 
 Computer Engineering Student  
 Beginner Embedded Systems and IoT Developer
+
+## Project Screenshots
+
+### 1. Circuit Overview
+Shows the ESP32, DHT22 sensor, LCD display, LED, and circuit connections.
+
+![Circuit Overview](Images/circuit-overview.png)
+
+### 2. Normal Operation
+Temperature: 24°C | Humidity: 40% | LED: OFF
+
+![Normal Operation](Images/normal-operation.png)
+
+### 3. High-Temperature Warning
+Temperature: 35°C | LED: ON | Warning activated.
+
+![High Temperature Warning](Images/high-temperature-warning.png)
