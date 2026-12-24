@@ -86,3 +86,9 @@ Temperature: 24°C | Humidity: 40% | LED: OFF
 Temperature: 35°C | LED: ON | Warning activated.
 
 ![High Temperature Warning](Images/high-temperature-warning.png)
+
+## Live Simulation
+
+You can view and interact with the project using Wokwi:
+
+[Open ESP32 Smart Environment Monitoring System](https://wokwi.com/projects/484260401715451905)
